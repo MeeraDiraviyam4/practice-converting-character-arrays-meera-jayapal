@@ -19,3 +19,17 @@ const messages = [
 for (let i=0; i < messages.length; i++) {
     console.log(messages[i].split('').reverse().join(''));
 }
+
+/* Task 2: Write your own reverse messages
+1. First, write your own short messages of inspiration (without reversing them).
+2. Then, use .split(''), reverse.(‘’) and .join('') to convert messages between
+strings and arrays dynamically so that you have a reverse output.
+3. Then log the messages.*/
+const myMessages = [
+    " Welcome to Launchcode!",
+    "Coding is Fun.",
+    "Everyday is a new opportunity.Enjoy Learning!"
+];
+for (let i=0; i < myMessages.length; i++) {
+    console.log(myMessages[i].split('').reverse().join(''));
+}
